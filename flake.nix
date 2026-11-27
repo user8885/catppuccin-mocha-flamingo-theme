@@ -32,7 +32,7 @@
       );
 
       overlays.default = final: prev: {
-        catppuccin-mocha-flaming-theme = final.callPackage ./theme.nix { };
+        catppuccin-mocha-flamingo-theme = final.callPackage ./theme.nix { };
       };
 
       #homeManagerModules.default = import ./nix/home-module.nix;
