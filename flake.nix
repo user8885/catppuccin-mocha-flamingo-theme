@@ -1,5 +1,5 @@
 {
-  description = "catppuccin-mocha-flaming-them";
+  description = "catppuccin-mocha-flamingo-theme";
 
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
@@ -31,9 +31,11 @@
         }
       );
 
-      nixpkgs.overlays = final: prev: {
+      nixpkgs.overlays = [ 
+      (final: prev: {
         catppuccin-mocha-flamingo-theme = final.callPackage ./theme.nix { };
-      };
+      })
+      ];
 
       #homeManagerModules.default = import ./nix/home-module.nix;
     };
