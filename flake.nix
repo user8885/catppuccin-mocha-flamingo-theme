@@ -1,5 +1,5 @@
 {
-  description = "Catppuccin gtk theme";
+  description = "catppuccin-mocha-flaming-them";
 
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
@@ -31,9 +31,10 @@
         }
       );
 
-      #overlays.default = final: prev: {
-      #  catppuccin-mocha-flaming-theme = final.callPackage ./theme.nix { };
-      #};
+      overlays.default = final: prev: {
+        catppuccin-mocha-flaming-theme = final.callPackage ./theme.nix { };
+      };
+
       #homeManagerModules.default = import ./nix/home-module.nix;
     };
 }

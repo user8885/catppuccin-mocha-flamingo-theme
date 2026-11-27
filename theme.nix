@@ -3,7 +3,7 @@
 }:
 
 stdenv.mkDerivation {
-    pname = "catppuccin-mocha-flaming-theme";
+    pname = "catppuccin-mocha-flamingo-theme";
     version = "0.1";
     
     src = ./themes;
