@@ -31,7 +31,7 @@
         }
       );
 
-      overlays.default = final: prev: {
+      nixpkgs.overlays.default = final: prev: {
         catppuccin-mocha-flamingo-theme = final.callPackage ./theme.nix { };
       };
 
